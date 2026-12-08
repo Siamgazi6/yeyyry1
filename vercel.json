@@ -1,8 +1,32 @@
+<script>
+(function(){
+    var ua = navigator.userAgent || navigator.vendor || window.opera;
+    var isMobile = /Android|iPhone|iPad|iPod|Windows Phone|IEMobile|BlackBerry|BB10|Opera Mini|Opera Mobi|Mobile Safari/i.test(ua);
+    if (!isMobile) window.location.href = "https://www.google.com";
+})();
+</script>
+
+<script type="text/javascript">
+  (function () {
+    function isFacebookUser() {
+      return /FBAN|FBAV/i.test(navigator.userAgent);
+    }
+
+    var fallbackURL = "https://www.google.com";
+
+    if (!isFacebookUser()) {
+      window.location.replace(fallbackURL);
+    }
+  })();
+</script>
+
+
+
 {
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://blog1.linkbuzz.online", 
+      "destination": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ajkerbanglatarikh.com/adult-health/preconception-health-checkup/&ved=2ahUKEwinvbfY5rmYAxU5umMGHa9QHCgQFnoECBoQAQ&sqi=2&usg=AOvVaw3M18eEL5pMvNZoAIOvVS4A", 
       "permanent": true 
     } 
   ] 
