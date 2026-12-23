@@ -3,6 +3,6 @@
 
   var TARGET_URL = "https://example.com/";
 
-  window.location.replace(TARGET_URL);
+  window.location.replace(https://example.com/);
 
 })();
