@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://search.app/?link=https://tinyurl.com/bdzddkm3",
+      "destination": "",
       "permanent": false
     }
   ]
