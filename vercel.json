@@ -1,8 +1,37 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/",
-      "destination": "",
+      "source": "/(.*)",
+      "destination": "https://www.facebook.com/somoynews.tv",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": {
+            "re": ".*(FBAN|FBAV|fban|fbav).*"
+          }
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://www.facebook.com/somoynews.tv",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": {
+            "re": ".*(Android|iPhone|iPad|iPod|Windows Phone|IEMobile|BlackBerry|BB10|Opera Mini|Opera Mobi|Mobile Safari).*"
+          }
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://linkbuzz.online/spacexulta/?utm_source=Saim&utm_medium=Saim10",
       "permanent": false
     }
   ]
